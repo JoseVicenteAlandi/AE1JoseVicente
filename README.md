@@ -1,0 +1,1 @@
+El juego consiste en que tienes que poner números e ir adivinando por las pistas que numero es. Tienes 10 intentos.
