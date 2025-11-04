@@ -1,3 +1,3 @@
 <?php
-
+//codigo del juego
 ?>
